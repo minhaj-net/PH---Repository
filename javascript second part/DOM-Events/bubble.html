@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Bubble</title>
+    <style>
+      body {
+        border: 2px solid green;
+        margin: 2px;
+      }
+      section {
+        border: 2px solid red;
+        margin: 2px;
+      }
+      ol {
+        border: 2px solid purple;
+        margin: 2px;
+      }
+      li {
+        border: 2px solid teal;
+        margin: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Explor event Bubble</h1>
+    <section>
+      <h1>LIst of things</h1>
+
+      <ol id="iteam-list">
+        <li id="iteam-1">Lorem, ipsum.</li>
+        <li id="iteam-2">Aliquid, quos.</li>
+        <li id="iteam-3">Quasi, nemo?</li>
+        <li id="iteam-4">Ratione, itaque.</li>
+        <li id="iteam-5">Voluptatibus, enim?</li>
+        <li id="iteam-6">Facilis, quos!</li>
+      </ol>
+    </section>
+    <script>
+      //List iteam 2 click handler
+      document.getElementById("iteam-2").addEventListener("click", function () {
+        console.log(" iteam 2 is clicked");
+      });
+      //ol iteam 2 click handler
+      document
+        .getElementById("iteam-list")
+        .addEventListener("click", function () {
+          console.log("ol is clicked");
+        });
+    </script>
+  </body>
+</html>

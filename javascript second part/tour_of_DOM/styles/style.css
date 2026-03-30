@@ -1,0 +1,28 @@
+h1 {
+  color: purple;
+}
+
+#food-title {
+  color: green;
+  font-size: 45px;
+  font-weight: 700;
+}
+
+.big {
+  font-size: 85px;
+}
+.bold {
+  font-weight: 900;
+}
+
+.bg-color {
+  background-color: blueviolet;
+}
+.section-style {
+  background-color: purple;
+  border: 6px solid green;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  color: aliceblue;
+}

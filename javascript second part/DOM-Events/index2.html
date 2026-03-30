@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <main>
+      <button id="btn-make-green">Make Green</button>
+      <button id="make-blue">Make Blue</button>
+      <button id="make-red">Make Red</button>
+
+      <div>
+        <h1 id="page-title">I will learn in javascript DOM</h1>
+        <button id="page-btn">Title Change</button>
+      </div>
+      <div>
+        <h1 id="user">No User</h1>
+        <button id="login">Login</button>
+      </div>
+      <div>
+        <p id="user-info">No user</p>
+        <input id="input-name" type="text" placeholder=" Enter your name " />
+        <button id="btn-ubdate">Ubdate</button>
+      </div>
+      <div>
+        <p id="page-user">There is no user</p>
+        <input id="user-input" type="" placeholder="Enter your name " />
+        <button id="user-btn">Ubdate Activity</button>
+      </div>
+    </main>
+    <script>
+      document
+        .getElementById("user-btn")
+        .addEventListener("click", function () {
+          const nameInput = document.getElementById("user-input");
+          const name = nameInput.value;
+          const userActivity = document.getElementById("page-user");
+          userActivity.innerText = name;
+        });
+    </script>
+
+    <script src="./script/handler.js"></script>
+  </body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rour of DOM</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 id="frist-header">Welcome to my web base DOM</h1>
+    </header>
+    <main id="main-container">
+      <section id="player-container">
+        <h1>PLayer</h1>
+        <ul id="player-list">
+          <li>Messi</li>
+          <li>Pele</li>
+          <li>Dybala</li>
+          <li>Otamedi</li>
+        </ul>
+      </section>
+      <section>
+        <h1>this is the main purpose of list</h1>
+        <ul>
+          <li>Home</li>
+          <li>About</li>
+          <li>Contact us</li>
+          <li id="purpose">Dom de re baba</li>
+        </ul>
+      </section>
+      <section>
+        <h1 class="food-title">Food are i like it</h1>
+        <ul class="minhaj">
+          <li class="foreign">Rice</li>
+          <li class="foreign">Potao</li>
+          <li class="foreign">Apple</li>
+          <li class="foreign">Banana</li>
+          <li class="foreign"><span>Orrange</span></li>
+          <li class="foreign"><span>Cu_cumber</span></li>
+          <li class="foreign">Pine-apple</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>I would like to some book about others likes:</h2>
+        <ul>
+          <li class="notSpeacial">Story</li>
+          <li class="notSpeacial">Writing</li>
+          <li class="notSpeacial">Cultural</li>
+          <li id="speacial">Natural</li>
+          <li class="notSpeacial">Funny content</li>
+          <li class="notSpeacial">Afraid content</li>
+        </ul>
+      </section>
+      <section>
+        <h1>This is for practise text</h1>
+        <div class="old-Dhaka">
+          <ul>
+            <li>
+              Oli goli is just a text? no it's <span>a bigger road </span> of bd
+            </li>
+            <li>Market is <span> gone by the </span> road</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <script>
+      // console.log("Welcome to my web base");
+      // console.log("this is higher resulated");
+      const students = {
+        name: "Abul",
+        id: 101,
+        study: function (subject) {
+          console.log(" Studying subject:", subject);
+        },
+      };
+
+      const licollection = document.getElementsByTagName("li");
+      // console.log(licollection);
+      for (const li of licollection) {
+        // console.log(li.innerText);
+      }
+
+      // all heading in here
+      const alheading = document.getElementsByTagName("h1");
+      // console.log(alheading);
+      for (const head of alheading) {
+        // console.log(head.innerText);
+      }
+
+      const foodTitleH1 = document.getElementById("food-title");
+      // console.log(foodTitleH1.innerText);
+      // foodTitleH1.innerText = "Food that makes me perfect";
+
+      const purposeElement = document.getElementById("purpose");
+      // console.log(purposeElement.innerText);
+      // purposeElement.innerText = "Jalali sleping band";
+
+      const foreignElements = document.getElementsByClassName("foreign");
+      // console.log(foreignElements);
+      for (const element of foreignElements) {
+        // console.log(element.innerText);
+      }
+
+      const bookSpacial = document.getElementById("speacial");
+      // console.log(bookSpacial.innerText);
+      // bookSpacial.innerText = "Natural Beauty";
+      const notSpeacialBooks = document.getElementsByClassName("notSpeacial");
+      // console.log(notSpeacialBooks);
+      for (const notSpeacialBook of notSpeacialBooks) {
+        // console.log(notSpeacialBook.innerText);
+      }
+
+      // query all selector here
+
+      // const SpanElements = document.querySelectorAll(".old-Dhaka ul li span");
+      // console.log(SpanElements);
+      // for (const SpanElement of SpanElements) {
+      // console.log(SpanElement.innerText);
+      //}
+    </script>
+    <script src="./script/hello.js"></script>
+    <script src="./script/ccsInJs.js"></script>
+    <script src="./script/child.js"></script>
+    <script src="./script/append.js"></script>
+  </body>
+</html>
